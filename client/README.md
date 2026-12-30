@@ -205,7 +205,37 @@ The application was manually tested for:
 
 ## AI-Assisted Development
 
-Development activities performed using the Code0 VS Code extension will be documented here with genuine examples and verification results.
+## AI-Assisted Development (Code0)
+
+Code0 VS Code extension was used during development to review the StockPilot application.
+
+### Activity 1: Security and Code Quality Review
+- Reviewed backend API security.
+- Identified missing authentication and authorization.
+- Reviewed CORS configuration and error handling.
+- Identified inventory management logic issues.
+- Reviewed database operations and frontend validation.
+- Generated recommendations for improving application reliability.
+
+**Outcome:** Identified security risks, potential bugs, and areas for future improvement.
+
+
+### Activity 2: Order Cancellation Logic Review
+- Reviewed order creation and stock deduction.
+- Identified missing inventory restoration when orders are cancelled.
+- Evaluated MongoDB transaction-based solutions.
+- Reviewed product references and stock consistency.
+
+**Outcome:** Identified improvements for reliable order cancellation and inventory management.
+
+### Activity 3: React Frontend Code Review
+- Reviewed Products, Orders, Analytics, Settings, and App components.
+- Identified form validation and quantity selection issues.
+- Reviewed API error handling and state management.
+- Identified opportunities to improve API configuration and performance.
+
+**Outcome:** Generated recommendations to improve frontend reliability, validation, and maintainability.
+
 
 ## Future Improvements
 
